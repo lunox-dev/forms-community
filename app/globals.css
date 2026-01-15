@@ -1,0 +1,109 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* ————————————————————————————————————————————————————————————————
+   Stop Motion font (for “Forms” only)
+——————————————————————————————————————————————————————————————— */
+@font-face {
+  font-family: 'Stop Motion';
+  src: url('/fonts/Stopmotion.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+.font-stop-motion {
+  font-family: 'Stop Motion', sans-serif;
+}
+
+@layer base {
+  :root {
+    /* Light mode – clean white background */
+    --background: 0 0% 100%;
+    --foreground: 0 0% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 10%;
+    --primary: 84 54% 50%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 30 80% 48%;
+    --secondary-foreground: 0 0% 100%;
+    --accent: 122 90% 14%;
+    --accent-foreground: 0 0% 100%;
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 45%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 90%;
+    --input: 0 0% 90%;
+    --ring: 84 54% 50%;
+    --chart-1: 84 54% 50%;
+    --chart-2: 30 80% 48%;
+    --chart-3: 122 90% 14%;
+    --chart-4: 200 80% 50%;
+    --chart-5: 270 70% 60%;
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 0 0% 20%;
+    --sidebar-primary: 84 54% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 0 0% 94%;
+    --sidebar-accent-foreground: 0 0% 20%;
+    --sidebar-border: 0 0% 90%;
+    --sidebar-ring: 84 54% 50%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 0 0% 7%;
+    --foreground: 0 0% 98%;
+    --card: 0 0% 10%;
+    --card-foreground: 0 0% 98%;
+    --popover: 0 0% 10%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 84 60% 55%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 30 85% 55%;
+    --secondary-foreground: 0 0% 100%;
+    --accent: 122 70% 25%;
+    --accent-foreground: 0 0% 100%;
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 65%;
+    --destructive: 0 70% 45%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 20%;
+    --input: 0 0% 20%;
+    --ring: 84 60% 55%;
+    --chart-1: 84 70% 60%;
+    --chart-2: 30 90% 60%;
+    --chart-3: 122 60% 35%;
+    --chart-4: 200 90% 60%;
+    --chart-5: 270 80% 70%;
+    --sidebar-background: 0 0% 12%;
+    --sidebar-foreground: 0 0% 90%;
+    --sidebar-primary: 84 60% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 0 0% 18%;
+    --sidebar-accent-foreground: 0 0% 90%;
+    --sidebar-border: 0 0% 20%;
+    --sidebar-ring: 84 60% 55%;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
